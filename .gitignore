@@ -1,0 +1,25 @@
+# 密钥与本地配置（绝对不能进仓库）
+.env
+*.env
+!.env.example
+
+# Java 构建产物
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 数据与输出
+*.db
+*.sqlite
+*.sqlite3
+out/
+logs/
+
+# 系统
+Thumbs.db
+.DS_Store
