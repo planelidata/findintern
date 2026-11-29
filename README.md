@@ -19,7 +19,7 @@
 
 ## 技术栈
 
-- Java 21
+- Java 25
 - Maven
 - SQLite
 - DeepSeek API
@@ -28,7 +28,7 @@
 
 ```bash
 # 需要环境变量：DEEPSEEK_API_KEY
-mvn compile exec:java
+IDE 上运行
 ```
 
 ## 说明
